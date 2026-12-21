@@ -1,6 +1,6 @@
 name = "BaryRational"
 uuid = "91aaffc3-5777-4842-85b7-5d3d5d6a3494"
-version = "1.1.1"
+version = "1.1.2"
 authors = ["Don MacMillen <don@macmillen.net> and contributors"]
 
 [deps]
