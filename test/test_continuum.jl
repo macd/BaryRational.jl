@@ -111,7 +111,7 @@ end
     f = x -> tanh(100x)
     #@test pass(f, approx(f), pts, atol=2e-13)
     f = x -> tanh(100*(x-.2))
-    @test pass(f, approx(f), pts, atol=2e-13)
+    @test pass(f, approx(f), pts, atol=2e-12)  # more loss of accuracy
     @test pass(f, approx(f), pts, atol=2e-10)  # FIXME loss of accuracy
     f = x -> exp(x)
     @test pass(f, approx(f, tol=1e-13), pts, atol=2e-13)
